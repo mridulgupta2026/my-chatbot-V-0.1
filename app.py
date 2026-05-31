@@ -8,8 +8,8 @@ st.title("🤖 AI Chatbot")
 st.caption("Real-time internet access ke saath!")
 
 # API clients
-groq_client = Groq(api_key=st.secrets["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"])
-tavily_client = TavilyClient(api_key=st.secrets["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"])
+groq_client = Groq(api_key=st.secrets["GROQ_API_KEY"])
+tavily_client = TavilyClient(api_key=st.secrets["TAVILY_API_KEY"])
 
 # History
 if "history" not in st.session_state:
